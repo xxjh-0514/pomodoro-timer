@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+pomodoro_data.json
+番茄钟.lnk
